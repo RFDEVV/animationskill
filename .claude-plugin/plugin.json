@@ -1,0 +1,11 @@
+{
+  "name": "rfdevv-studio-skills",
+  "description": "All-in-one AI video, 3D coding lyrics, Roblox 3D, and cartoon animation suite by RFDEVV (rfdevv.com).",
+  "version": "2.0.0",
+  "author": {
+    "name": "RFDEVV",
+    "url": "https://rfdevv.com"
+  },
+  "homepage": "https://rfdevv.com",
+  "license": "MIT"
+}

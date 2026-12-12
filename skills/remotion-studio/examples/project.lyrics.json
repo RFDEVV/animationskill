@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "Video Lirik di Tablet",
+    "aspect": "9:16",
+    "resolution": "1080p",
+    "fps": 60,
+    "theme": "neon"
+  },
+  "audio": {
+    "narration": "audio/narration.mp3",
+    "musicVolume": 0
+  },
+  "subtitles": {
+    "enabled": false
+  },
+  "scenes": [
+    {
+      "id": "lyr",
+      "type": "lyrics",
+      "startSec": 0,
+      "durationSec": 35,
+      "lines": "audio/lyrics.lines.json",
+      "words": "audio/lyrics.words.json",
+      "device": "tablet",
+      "style": "plain",
+      "title": "Judul Lagu",
+      "artist": "Penyanyi"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "remotion-studio-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "bash scripts/render.sh out/final.mp4",
+    "draft": "bash scripts/render.sh out/draft.mp4 --draft",
+    "still": "remotion still src/index.ts Main out/still.png --frame=60",
+    "typecheck": "tsc --noEmit"
+  }
+}
