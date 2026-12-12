@@ -2,7 +2,7 @@
 
 **English** · [Bahasa Indonesia](README.id.md)
 
-[![check](https://github.com/rfdevv/rfdevv-studio-skills/actions/workflows/check.yml/badge.svg)](https://github.com/rfdevv/rfdevv-studio-skills/actions/workflows/check.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![check](https://github.com/RFDEVV/animationskill/actions/workflows/check.yml/badge.svg)](https://github.com/RFDEVV/animationskill/actions/workflows/check.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Universal, modular AI Video, Coding Lyrics, and 3D Animation Studio Plugin — created and curated by **RFDEVV** ([rfdevv.com](https://rfdevv.com)).  
 Works across **Google Antigravity**, **Claude Code**, **Codex**, **OpenCode**, **Hermes**, **Cursor**, and any `AGENTS.md`-compatible agent.
@@ -13,24 +13,24 @@ Works across **Google Antigravity**, **Claude Code**, **Codex**, **OpenCode**, *
 
 Paste the repository link into your AI agent chat and ask:
 
-> *"Install this skill/plugin from GitHub and show me the command menu: https://github.com/rfdevv/rfdevv-studio-skills"*
+> *"Install this skill/plugin from GitHub and show me the command menu: https://github.com/RFDEVV/animationskill"*
 
 <details>
 <summary>🤖 <b>AI Agent Auto-Install Protocol</b> (Read automatically by Antigravity / Claude Code / Codex / OpenCode / Hermes)</summary>
 
 1. **Google Antigravity (Windows PowerShell):**
    ```powershell
-   if (Test-Path "$HOME\.gemini\config\plugins\rfdevv-studio-skills") { git -C "$HOME\.gemini\config\plugins\rfdevv-studio-skills" pull } else { git clone https://github.com/rfdevv/rfdevv-studio-skills.git "$HOME\.gemini\config\plugins\rfdevv-studio-skills" }
+   if (Test-Path "$HOME\.gemini\config\plugins\rfdevv-studio-skills") { git -C "$HOME\.gemini\config\plugins\rfdevv-studio-skills" pull } else { git clone https://github.com/RFDEVV/animationskill.git "$HOME\.gemini\config\plugins\rfdevv-studio-skills" }
    node "$HOME\.gemini\config\plugins\rfdevv-studio-skills\scripts\doctor.mjs"
    ```
    **macOS / Linux:**
    ```bash
-   if [ -d "$HOME/.gemini/config/plugins/rfdevv-studio-skills" ]; then git -C "$HOME/.gemini/config/plugins/rfdevv-studio-skills" pull; else git clone https://github.com/rfdevv/rfdevv-studio-skills.git ~/.gemini/config/plugins/rfdevv-studio-skills; fi
+   if [ -d "$HOME/.gemini/config/plugins/rfdevv-studio-skills" ]; then git -C "$HOME/.gemini/config/plugins/rfdevv-studio-skills" pull; else git clone https://github.com/RFDEVV/animationskill.git ~/.gemini/config/plugins/rfdevv-studio-skills; fi
    node ~/.gemini/config/plugins/rfdevv-studio-skills/scripts/doctor.mjs
    ```
 2. **Claude Code / Codex / OpenCode / Hermes / Cursor / All:**
    ```bash
-   git clone --depth 1 https://github.com/rfdevv/rfdevv-studio-skills.git /tmp/rfdevv-studio && node /tmp/rfdevv-studio/install.mjs --target all && rm -rf /tmp/rfdevv-studio
+   git clone --depth 1 https://github.com/RFDEVV/animationskill.git /tmp/rfdevv-studio && node /tmp/rfdevv-studio/install.mjs --target all && rm -rf /tmp/rfdevv-studio
    ```
 3. **MANDATORY ON INSTALL:** Immediately after installing, greet the user (`by RFDEVV · rfdevv.com`), display the full **Command Menu** table below, ask which **Voice Source** they prefer when creating narrated videos (**Free Edge-TTS**, **ElevenLabs MCP / API**, or **Manual Audio**), and link `[RFDEVV Studio Skills](customization://rfdevv-studio-skills)`.
 

@@ -2,7 +2,7 @@
 
 [English](README.md) · **Bahasa Indonesia**
 
-[![check](https://github.com/rfdevv/rfdevv-studio-skills/actions/workflows/check.yml/badge.svg)](https://github.com/rfdevv/rfdevv-studio-skills/actions/workflows/check.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![check](https://github.com/RFDEVV/animationskill/actions/workflows/check.yml/badge.svg)](https://github.com/RFDEVV/animationskill/actions/workflows/check.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Plugin & Suite Skill AI Video, Lirik Coding, dan Animasi 3D Universal — dikembangkan oleh **RFDEVV** ([rfdevv.com](https://rfdevv.com)).  
 Bisa dipakai di **Google Antigravity**, **Claude Code**, **Codex**, **OpenCode**, **Hermes**, **Cursor**, dan agent lain yang mendukung `SKILL.md` / `AGENTS.md`.
@@ -13,7 +13,7 @@ Bisa dipakai di **Google Antigravity**, **Claude Code**, **Codex**, **OpenCode**
 
 Tempel link repo ini ke chat AI kamu:
 
-> *"Tolong instal skill GitHub ini dan tampilkan menu perintahnya: https://github.com/rfdevv/rfdevv-studio-skills"*
+> *"Tolong instal skill GitHub ini dan tampilkan menu perintahnya: https://github.com/RFDEVV/animationskill"*
 
 ---
 
