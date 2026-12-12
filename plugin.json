@@ -1,0 +1,18 @@
+{
+  "name": "rfdevv-studio-skills",
+  "displayName": "RFDEVV Studio Skills — All-in-One AI Video & Animation Suite",
+  "version": "2.0.0",
+  "description": "Universal AI video, coding lyrics, and 3D animation plugin by RFDEVV (rfdevv.com). Combines Remotion Studio Pro (/remotion-studio with Phone/Laptop/PC mockups, SVG icons, humor & jumpscares), LyricsEnrai Pro (/lyricsenrai with 3D Neon VS Code, TikTok UI Metaphor & music_edit, dynamic rain/heart/cat backgrounds & custom intro), Roblox 3D (/roblox3d, /roblox-story, /vintage2d, /vox-collage, /vox-dossier), and Antigravity 3D Animation (/cartoon-3d-short, /captions, /minecraft-story). Invoke /rfdevv-studio anytime.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "RFDEVV",
+    "url": "https://rfdevv.com"
+  },
+  "homepage": "https://rfdevv.com",
+  "repository": "https://github.com/rfdevv/rfdevv-studio-skills",
+  "suggestedPrompts": [
+    "/rfdevv-studio Tampilkan menu perintah dan cek kesiapan sistem",
+    "/remotion-studio Iklanin website https://stickersuara.rfdevv.com/ pakai mockup HP/Laptop 60fps",
+    "/lyricsenrai Buatkan video lirik coding 3D neon dengan background hujan otomatis"
+  ]
+}

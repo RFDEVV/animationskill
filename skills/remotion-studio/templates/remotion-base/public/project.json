@@ -1,0 +1,13 @@
+{
+  "meta": { "title": "Contoh Promo Toko Kopi", "aspect": "9:16", "resolution": "1080p", "fps": 30, "theme": "neon" },
+  "audio": { "sfx": [] },
+  "subtitles": { "enabled": true, "style": "karaoke", "position": "lower", "maxWordsPerPage": 4, "uppercase": true },
+  "scenes": [
+    { "id": "hook", "type": "hook", "startSec": 0, "durationSec": 10, "variant": "punch",
+      "lines": ["STOP SCROLL!", "Kopi ini beda banget", "Rasanya bikin kaget", "Tonton sampai habis"] },
+    { "id": "point", "type": "text", "startSec": 10, "durationSec": 4, "text": "Dibuat dari biji *pilihan* petani lokal", "sub": "tokokopi.id" },
+    { "id": "site", "type": "screenshot", "startSec": 14, "durationSec": 9, "image": "images/sample-site.png", "favicon": "images/favicon.png", "url": "tokokopi.id",
+      "focus": [ { "x": 0.08, "y": 0.08, "w": 0.45, "h": 0.12, "atSec": 2.5 }, { "x": 0.55, "y": 0.35, "w": 0.35, "h": 0.15, "atSec": 5.5 } ] },
+    { "id": "cta", "type": "cta", "startSec": 23, "durationSec": 5, "headline": "Pesan sekarang", "sub": "tokokopi.id", "button": "Kunjungi website", "logo": "images/favicon.png" }
+  ]
+}
